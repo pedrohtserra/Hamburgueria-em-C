@@ -229,7 +229,7 @@ void menu(int *escolha) {
 
 void gerarRecibo(int senha, char pedido[], int valor) {
     printf("\n--- RECIBO GERADO ---");
-    printf("\nID: %d | Item: %s | Valor: R$ %d,00", senha, pedido, valor);
+    printf("\nSenha: %d | Item: %s | Valor: R$ %d,00", senha, pedido, valor);
     printf("\n---------------------\n");
 }
 
@@ -237,7 +237,7 @@ void mostrarRecibo(int senha, char pedido[], int valor) {
     printf("\n========================================");
     printf("\n       RECIBO DE PAGAMENTO - FINAL      ");
     printf("\n========================================");
-    printf("\n Senha do Pedido: %03d", senha);
+    printf("\n ID do Pedido: %03d", senha);
     printf("\n Item Consumido:  %s", pedido);
     printf("\n Total Pago:      R$ %d,00", valor);
     printf("\n========================================\n");
